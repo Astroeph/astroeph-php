@@ -1,10 +1,17 @@
 #!/usr/bin/env bash
-# Compiles the library for this computer into prebuilt/.
+# Compiles the library for this computer into prebuilt/; with the argument
+# "macos-arm64" for Apple chips, on any Mac.
 # Needs ../astroeph and ../astroeph-c beside this folder.
 set -euo pipefail
 here=$(cd "$(dirname "$0")/.." && pwd)
 cd "$here/../astroeph-c"
 source tools/env.sh
+if [ "${1:-}" = macos-arm64 ]; then
+  cargo build --release --target aarch64-apple-darwin
+  mkdir -p "$here/prebuilt/$1"
+  cp target/aarch64-apple-darwin/release/libastroeph.dylib "$here/prebuilt/$1/"
+  exit
+fi
 cargo build --release
 case $(uname -s) in
   Darwin) os=macos file=libastroeph.dylib ;;
