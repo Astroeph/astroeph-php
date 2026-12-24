@@ -1,0 +1,19 @@
+{
+    "name": "astroeph/astroeph",
+    "description": "AstroEph ephemeris engine for PHP: planets, houses, ayanamshas, sunrise and eclipses, offline and with the data built in.",
+    "type": "library",
+    "license": "AGPL-3.0-only",
+    "authors": [{ "name": "Laxman Adhikari" }],
+    "require": {
+        "php": ">=8.2",
+        "ext-ffi": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "AstroEph\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "@php tests/run.php"
+    }
+}
