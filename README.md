@@ -1,5 +1,7 @@
 # AstroEph for PHP
 
+[Guide with examples](https://astroeph.com/docs/php) · [All docs](https://astroeph.com/docs) · [Accuracy](https://astroeph.com/accuracy) · [Hosted API](https://astroeph.com/api)
+
 Positions of the Sun, Moon, planets and asteroids from NASA JPL data, houses,
 ayanamshas, rising and setting, eclipses and more. Works offline: the data for
 1850–2149 are built in.
